@@ -202,6 +202,8 @@ alias vpn='sudo openvpn --config ~/Downloads/profile-userlocked.ovpn'
 alias batstat='upower -i /org/freedesktop/UPower/devices/battery_BAT0'
 alias speed='speedtest-cli'
 alias t='tmux'
+alias dcomposer='docker compose run --rm app composer'
+alias dartisan='docker compose run --rm app php artisan'
 
 # --------------------------------------------------
 
